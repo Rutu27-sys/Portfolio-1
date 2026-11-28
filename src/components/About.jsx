@@ -4,6 +4,7 @@ import gsap from 'gsap'
 import { useGSAP} from '@gsap/react'
 import _ScrollTrigger, { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { TextPlugin } from 'gsap/TextPlugin'
+import PhotoShot2Img from '../assets/PhotoShot2.png'
 
 gsap.registerPlugin(useGSAP,ScrollTrigger,TextPlugin)
 
@@ -84,7 +85,7 @@ const About = ({cardRef, sunflowerRef}) => {
   return (
     <div id='About'>
       <div className="box2" id='IdCard'> Id Card </div>
-      <div id="borderbox"> border</div>
+      <div > <img id="borderbox" src={PhotoShot2Img}  alt="ProfilePic" /></div>
       <div id="descrip"> </div>
        <div  ref={cardRef} className="box"> 
        </div>

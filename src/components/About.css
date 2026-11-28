@@ -39,13 +39,15 @@
 #borderbox{
     position: absolute;
     width: 240px;
-    height: 170px;
+    height: 200px;
     border: 10px solid #F59E08;
     border-radius: 30px;
     top: 130%;
     left: 13%;
     z-index: 5;
     opacity: 0;
+   object-fit: cover;  
+   object-position: center;
 }
 #IdCard{
     opacity: 0;

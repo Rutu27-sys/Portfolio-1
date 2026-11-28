@@ -8,7 +8,10 @@ import Projects from './Projects.jsx'
 import ArtGallery from './ArtGallery.jsx'
 import Navbar from './Navbar'
 import SunflowerImg from '../assets/Sunflower.png'
-import ProfileImg from '../assets/Sunflower.png'
+import PhotoShotImg from '../assets/PhotoShot1.png'
+import PhotoShot2Img from '../assets/PhotoShot2.png'
+import PhotoShot3Img from '../assets/PhotoShot3.png'
+import PhotoShot4Img from '../assets/PhotoShot4.png'
 import { ScrollTrigger } from 'gsap/all'
 import { link as Srolllink} from 'react-scroll'
 import Contacts from './Contacts.jsx'
@@ -84,6 +87,16 @@ const Home = () => {
     )
   })
 
+  useGSAP(()=>{
+      gsap.to(ProfileRef.current, {
+       ease :  'none',
+       opacity: 0,
+       scrollTrigger: {
+       trigger: "#About",     
+       start: "top 70%",      
+       toggleActions: "play none none reverse",
+    }})})
+
 
   return (
     <div className="app">
@@ -105,7 +118,7 @@ const Home = () => {
     <div className="card" ref={cardRef}>
       <img id="sunflower" src={SunflowerImg} ref={sunflowerRef} alt="Sunflower" />
     </div>
-    <div > <img id="Profile" src={ProfileImg} ref={ProfileRef} alt="ProfilePic" /> </div>
+    <div > <img id="Profile" src={PhotoShotImg} ref={ProfileRef} alt="ProfilePic" /> </div>
        <About cardRef={cardRef} sunflowerRef={sunflowerRef}/>
        <Projects />
        <ArtGallery />

@@ -78,6 +78,11 @@ body {
   height:50px;
 }
 
+#Profile{
+    width: 8%;
+    height: 15%;
+    z-index: 3;
+}
 .headline h1{
     color:#FAF3E0;
     font-size:96px;
