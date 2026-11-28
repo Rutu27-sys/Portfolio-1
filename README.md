@@ -1,16 +1,57 @@
-# React + Vite
+# Personal Portfolio – Creative Developer Portfolio
+A personal portfolio website designed to showcase my projects, technical skills, creative work, and journey as a developer.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+The portfolio combines frontend development with visual storytelling, interactive animations, and modern web design to create an engaging digital space that represents my work and creativity.
 
-Currently, two official plugins are available:
+## Project Overview
+A traditional resume provides limited opportunities to demonstrate practical development skills, creativity, and personal projects.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+As someone interested in both technology and design, I wanted a platform where I could present my work beyond a list of skills and qualifications.
 
-## React Compiler
+## My Contribution
+I independently designed and developed the portfolio website.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**My contributions include:**
 
-## Expanding the Oxlint configuration
+Conceptualizing the website layout and overall visual direction.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Designing the user interface and planning the user experience.
+
+Developing the website using React.js.
+
+Creating reusable components and organizing the project structure.
+
+Implementing GSAP animations and interactive elements.
+
+Integrating personal projects, skills, and creative work.
+
+Refining typography, spacing, and visual hierarchy to maintain design consistency.
+
+## What I Learned
+Building my portfolio helped me combine technical development skills with creative design.
+
+**React Development:** Strengthened my understanding of component-based architecture and reusable components.
+
+**Advanced CSS:** Improved my ability to create modern layouts, responsive sections, and visual effects.
+
+**Animation:** Gained practical experience using GSAP to create engaging web interactions.
+
+**UI/UX Design:** Learned how to plan layouts, maintain visual consistency, and improve navigation.
+
+**Creative Development:** Explored how programming and visual storytelling can work together.
+
+**Portfolio Development:** Learned how to present projects and technical skills in a professional and organized manner.
+
+## Future Improvements
+Add more interactive project previews.
+
+Introduce additional creative animations and transitions.
+
+Improve accessibility and responsive design.
+
+Add a downloadable resume.
+
+Continuously update the portfolio with new projects and experiments.
+
+## Project Objective
+The objective of this project is to build a professional digital presence that showcases my development skills, creative interests, and ability to design and develop engaging web experiences.
